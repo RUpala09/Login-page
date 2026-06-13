@@ -58,5 +58,7 @@ button{
     font-size: 20px;
     font-weight: 600;
     border-radius: 10px;
+    background-color: black;
+    color: white;
 
 }
