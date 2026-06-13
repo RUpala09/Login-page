@@ -1,0 +1,62 @@
+.login-page{
+    border: 2px solid black;
+     height: 500px;
+    /* width: 1200px; */ 
+    margin: 120px 420px 0px 420px;
+    background-color:rgb(250, 252, 252);
+    border-radius: 10px;
+}
+
+.fa-circle-user{
+    font-size: 50px;
+    padding-top: 20px;
+}
+
+.logo{
+    text-align: center;
+}
+
+.email{
+    font-size: 25px;    
+    padding: 26px 0px 0px 80px;
+}
+
+.email-id{
+    width: 400px;
+    margin-left: 15px;
+    border-radius: 8px;
+}
+
+.password{
+    font-size: 25px;    
+    padding: 26px 0px 0px 80px;
+}
+
+.pass{
+    width: 400px;
+    margin-left: 15px;
+    border-radius: 8px;
+}
+
+.forgot-pass{
+    text-align: center;
+    margin-top: 15px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.login-button{
+    text-align: center;
+    margin-top: 35px;
+}
+
+button{
+    height: 50px;
+    width: 100px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+
+}
